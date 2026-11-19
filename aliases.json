@@ -25,6 +25,7 @@
   "(tap-hold-next-release 200 ent (layer-toggle U_SYM))": "TH[ent->SYM]",
   "(tap-hold-next-release 200 bspc (layer-toggle U_NUM))": "TH[bspc->NUM]",
   
+  "(tap-hold-next-release 200 tab (layer-toggle U_UTIL))": "TH[tab->UTIL]",
   "(layer-switch U_TAP)": "LS[TAP]",
   "(layer-switch U_EXTRA)": "LS[EXTRA]",
   "(layer-switch U_BASE)": "LS[BASE]",
