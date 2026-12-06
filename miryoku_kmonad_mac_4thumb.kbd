@@ -12,7 +12,7 @@
 ;; escape lives on U_UTIL (hold v thumb + right index home). See notes at the bottom.
 
 (defcfg
-  input (iokit-name )
+  input (iokit-name "Apple Internal Keyboard / Trackpad")
   output (kext)
   fallthrough true)
 

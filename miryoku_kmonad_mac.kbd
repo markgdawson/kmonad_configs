@@ -2,7 +2,7 @@
 ;; github.com/manna-harbour/miryoku
        
 (defcfg
-  input (iokit-name )
+  input (iokit-name "Apple Internal Keyboard / Trackpad")
   output (kext)
   fallthrough true)
 
